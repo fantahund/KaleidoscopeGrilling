@@ -136,7 +136,7 @@ public final class Seasonings {
             if (Skewers.is(stack, PENDING)) {
                 // Shaking: hold for 4 s (getUseDuration 80), without animation
                 stack.setData(DataComponentTypes.CONSUMABLE, Consumable.consumable().consumeSeconds(4).animation(ItemUseAnimation.NONE)
-                        .sound(Key.key("minecraft", "intentionally_empty")).hasConsumeParticles(false).build());
+                        .sound(org.bukkit.Registry.SOUND_EVENT.get(Key.key("minecraft", "intentionally_empty"))).hasConsumeParticles(false).build());
             }
         }
         stack.setData(DataComponentTypes.LORE, ItemLore.lore(lore(stack, ingredients)));
